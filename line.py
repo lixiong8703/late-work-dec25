@@ -4,6 +4,6 @@ Data only; main.py owns validation and writing /output/entry.txt.
 """
 
 LINE = (
-    "Sorry, security stopped me because my badge photo still has hair, "
+    "Sorry, security stopped me — my badge photo still has hair, "
     "confidence, and a start date from three managers ago."
 )

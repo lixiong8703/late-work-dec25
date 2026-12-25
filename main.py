@@ -19,7 +19,7 @@ def check(line: str) -> None:
     assert "\n" not in line and line.strip() == line
     # Punchline must land at the very end, per the judge brief.
     assert line.endswith("three managers ago."), line
-    for required in ("security stopped me", "badge photo", "hair, confidence"):
+    for required in ("security stopped me — my badge photo", "hair, confidence"):
         assert required in line, required
 
 

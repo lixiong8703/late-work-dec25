@@ -6,8 +6,8 @@
 
 Entry for [make.fun](https://make.fun/c/u-anhtan7d123-the-funniest-one-line-excuse-for-being-873eee35).
 
-Sorry, security stopped me because my badge photo still has hair, confidence, and a start date from three managers ago.
+Sorry, security stopped me — my badge photo still has hair, confidence, and a start date from three managers ago.
 
-119 characters, one line.
+113 characters, one line.
 
 Run: `python3 -P -s main.py` writes the line to `/output/entry.txt`.
